@@ -1,0 +1,17 @@
+{
+  "name": "jarvis-mobile",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "scripts": { "start": "expo start" },
+  "dependencies": {
+    "expo": "latest",
+    "react": "latest",
+    "react-native": "latest",
+    "expo-sqlite": "latest",
+    "expo-file-system": "latest",
+    "expo-speech": "latest",
+    "llama.rn": "latest",
+    "whisper.rn": "latest"
+  },
+  "devDependencies": { "typescript": "latest", "@types/react": "latest" }
+}
